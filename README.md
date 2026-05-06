@@ -1,2 +1,2 @@
 # Jogo da Forca
-Um jofo da forca criado com a linguagem python
+Um jogo da forca criado com a linguagem python
